@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - msbuying company</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div style="text-align: center; margin-top: 50px;">
+        <div
+            style="display: inline-block; width: 100px; height: 100px; background-color: #007BFF; border-radius: 50%; margin-bottom: 20px;">
+            <span style="color: rgb(255, 255, 255); font-size: 24px; line-height: 100px;">MS</span>
+        </div>
+        <ul style="list-style-type: none; padding: 0; display: flex; justify-content: center; gap: 20px;">
+            <li><a href="index.html" style="text-decoration: none; color: #007BFF;">Home</a></li>
+            <li><a href="services.html" style="text-decoration: none; color: #007BFF;">Services</a></li>
+            <li><a href="contact.html" style="text-decoration: none; color: #007BFF;">Contact</a></li>
+        </ul>
+    </div>
+    <div style="max-width: 800px; margin: 0 auto; padding: 20px;">
+        <h1>Contact Us</h1>
+        <p>Get in touch with us for your inquiries.</p>
+        <form class="contact-form" method="post" action="/submit">
+            <div class="mb-3">
+                <label for="exampleInputFirstname" class="form-label">First Name</label>
+                <input type="text" class="form-control" id="exampleInputFirstname" name="name">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputemail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="exampleInputemail" name="email">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputmessage" class="form-label">Message</label>
+                <textarea class="form-control" id="exampleInputmessage" rows="3" name="message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>
